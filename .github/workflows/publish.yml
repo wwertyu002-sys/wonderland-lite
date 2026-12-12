@@ -34,6 +34,7 @@ jobs:
     environment: ${{ matrix.env }}
     permissions:
       id-token: write
+      contents: read
     strategy:
       max-parallel: 1
       matrix:
