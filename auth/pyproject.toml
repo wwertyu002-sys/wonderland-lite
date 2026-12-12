@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wonderland-auth-lite"
+dynamic = ["version"]
+description = "Safe password hashing (scrypt) and random tokens using only the Python standard library."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Wonderland Developer Tools", email = "wonderlandai.support@gmail.com"}]
+keywords = ["password", "hashing", "scrypt", "authentication", "security", "login", "flask", "fastapi", "django"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+
+[project.urls]
+"Full version (Wonderland Auth Core)" = "https://1173803826934.gumroad.com/l/qniypjs"
+Store = "https://1173803826934.gumroad.com/"
+
+[tool.setuptools.dynamic]
+version = {attr = "wonderland_auth_lite.__version__"}
+
+[tool.setuptools.package-data]
+wonderland_auth_lite = ["py.typed"]

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wonderland-permissions-lite"
+dynamic = ["version"]
+description = "Deny-by-default roles and permissions (RBAC) defined in code, with wildcards and inheritance."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Wonderland Developer Tools", email = "wonderlandai.support@gmail.com"}]
+keywords = ["rbac", "permissions", "roles", "authorization", "access-control", "acl", "flask", "fastapi", "django"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+
+[project.urls]
+"Full version (Wonderland Permissions Core)" = "https://1173803826934.gumroad.com/l/aozrmy"
+Store = "https://1173803826934.gumroad.com/"
+
+[tool.setuptools.dynamic]
+version = {attr = "wonderland_permissions_lite.__version__"}
+
+[tool.setuptools.package-data]
+wonderland_permissions_lite = ["py.typed"]
