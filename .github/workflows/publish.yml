@@ -23,13 +23,19 @@ jobs:
   publish:
     needs: test
     runs-on: ubuntu-latest
-    environment: pypi
+    # PyPI needs a distinct trusted-publisher config per pending project,
+    # so each package publishes from its own environment.
+    environment: ${{ matrix.env }}
     permissions:
       id-token: write
     strategy:
       max-parallel: 1
       matrix:
-        pkg: [ratelimit, permissions, auth, logverity]
+        include:
+          - {pkg: ratelimit, env: pypi}
+          - {pkg: permissions, env: pypi-permissions}
+          - {pkg: auth, env: pypi-auth}
+          - {pkg: logverity, env: pypi-logverity}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
