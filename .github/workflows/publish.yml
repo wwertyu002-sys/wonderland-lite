@@ -37,6 +37,7 @@ jobs:
       contents: read
     strategy:
       max-parallel: 1
+      fail-fast: false
       matrix:
         include:
           - {pkg: ratelimit, env: pypi}
