@@ -4,6 +4,11 @@ on:
   release:
     types: [published]
   workflow_dispatch:
+    inputs:
+      skip:
+        description: "Package folder to skip this run (e.g. logverity)"
+        required: false
+        default: ""
 
 jobs:
   test:
@@ -22,6 +27,7 @@ jobs:
 
   publish:
     needs: test
+    if: ${{ always() && needs.test.result == 'success' }}
     runs-on: ubuntu-latest
     # PyPI needs a distinct trusted-publisher config per pending project,
     # so each package publishes from its own environment.
@@ -38,11 +44,15 @@ jobs:
           - {pkg: logverity, env: pypi-logverity}
     steps:
       - uses: actions/checkout@v4
+        if: ${{ github.event.inputs.skip != matrix.pkg }}
       - uses: actions/setup-python@v5
+        if: ${{ github.event.inputs.skip != matrix.pkg }}
         with:
           python-version: "3.13"
       - run: pip install build && python -m build ${{ matrix.pkg }}
+        if: ${{ github.event.inputs.skip != matrix.pkg }}
       - uses: pypa/gh-action-pypi-publish@release/v1
+        if: ${{ github.event.inputs.skip != matrix.pkg }}
         with:
           packages-dir: ${{ matrix.pkg }}/dist/
           skip-existing: true
