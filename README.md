@@ -1,5 +1,7 @@
 # Wonderland Lite
 
+![Wonderland Lite](assets/cover.png)
+
 Free, MIT-licensed, dependency-free Python libraries for the backend pieces every app needs.
 
 | Package | Install | What it does |
