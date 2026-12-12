@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.urls]
-"Full version (Wonderland LogVerity)" = "https://1173803826934.gumroad.com/"
+"Full version" = "https://1173803826934.gumroad.com/"
 Store = "https://1173803826934.gumroad.com/"
 
 [tool.setuptools.dynamic]

@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.urls]
-"Full version (Wonderland Auth Core)" = "https://1173803826934.gumroad.com/l/qniypjs"
+"Full version" = "https://1173803826934.gumroad.com/l/qniypjs"
 Store = "https://1173803826934.gumroad.com/"
 
 [tool.setuptools.dynamic]

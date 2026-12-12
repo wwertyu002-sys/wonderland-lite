@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.urls]
-"Full version (Wonderland Rate Limit Core)" = "https://1173803826934.gumroad.com/l/timvqs"
+"Full version" = "https://1173803826934.gumroad.com/l/timvqs"
 Store = "https://1173803826934.gumroad.com/"
 
 [tool.setuptools.dynamic]

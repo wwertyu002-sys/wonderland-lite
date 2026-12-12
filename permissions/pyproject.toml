@@ -23,7 +23,7 @@ classifiers = [
 ]
 
 [project.urls]
-"Full version (Wonderland Permissions Core)" = "https://1173803826934.gumroad.com/l/aozrmy"
+"Full version" = "https://1173803826934.gumroad.com/l/aozrmy"
 Store = "https://1173803826934.gumroad.com/"
 
 [tool.setuptools.dynamic]
