@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wonderland-coldmail-lite"
+dynamic = ["version"]
+description = "Dependency-free cold email guardrails for Python: SPF/DKIM/DMARC check, one-click unsubscribe headers, compliance footer and a SQLite suppression list."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Wonderland Developer Tools", email = "wonderlandai.support@gmail.com"}]
+keywords = ["cold-email", "email", "deliverability", "spf", "dkim", "dmarc", "unsubscribe", "rfc8058", "can-spam", "gdpr", "pdpa"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: Email",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Store = "https://1173803826934.gumroad.com/"
+
+[tool.setuptools.dynamic]
+version = {attr = "wonderland_coldmail_lite.__version__"}
+
+[tool.setuptools.package-data]
+wonderland_coldmail_lite = ["py.typed"]

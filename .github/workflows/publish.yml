@@ -16,7 +16,7 @@ jobs:
     strategy:
       matrix:
         python: ["3.10", "3.13"]
-        pkg: [ratelimit, permissions, auth, logverity]
+        pkg: [ratelimit, permissions, auth, logverity, coldmail]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,6 +44,7 @@ jobs:
           - {pkg: permissions, env: pypi-permissions}
           - {pkg: auth, env: pypi-auth}
           - {pkg: logverity, env: pypi-logverity}
+          - {pkg: coldmail, env: pypi-coldmail}
     steps:
       - uses: actions/checkout@v4
         if: ${{ github.event.inputs.skip != matrix.pkg }}
